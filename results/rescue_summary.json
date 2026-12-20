@@ -1,0 +1,19 @@
+{
+  "status": "returning",
+  "flight_height_m": 3.0,
+  "search_center_m": [
+    34.0,
+    -35.5
+  ],
+  "search_side_m": 18.0,
+  "lane_step_m": 2.0,
+  "waypoints_reached": 21,
+  "waypoints_total": 21,
+  "search_elapsed_wall_s": 736.29,
+  "mission_elapsed_wall_s": 736.29,
+  "horizontal_path_m": 258.17,
+  "max_faces_one_image": 1,
+  "images_with_detections": 276,
+  "confirmed_survivor_candidates": 6,
+  "ground_truth_verified": false
+}
