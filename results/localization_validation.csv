@@ -1,0 +1,7 @@
+detection_id,matched_model,estimated_x_m,estimated_y_m,model_origin_x_m,model_origin_y_m,observations,distance_to_model_origin_m
+1,face3,31.372,-39.996,32,-39,41,1.177
+2,face5,24.096,-34.257,25,-35,17,1.170
+3,face1,36.007,-35.085,35,-35,68,1.011
+4,face6,37.847,-30.297,37,-31,30,1.101
+5,face2,41.545,-38.906,42,-40,28,1.185
+6,face4,40.103,-32.817,40,-34,32,1.187
